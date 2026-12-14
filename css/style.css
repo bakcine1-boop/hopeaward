@@ -136,7 +136,7 @@ body.menu-open .nav{color:#fff;background:transparent;box-shadow:none}
 @keyframes drift{from{transform:scale(1.05) translate(0,0)}to{transform:scale(1.15) translate(-2%,-2%)}}
 .tanjeong::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,26,48,.92) 0%,rgba(11,26,48,.6) 55%,rgba(11,26,48,.85) 100%)}
 .tj-grid{position:relative;z-index:2;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7vw,120px);align-items:center}
-.tj-hanja{display:flex;flex-direction:column;align-items:center;font-family:var(--serif);font-weight:300;font-size:clamp(120px,17vw,250px);line-height:1.02;color:transparent;-webkit-text-stroke:1px var(--gold-l);background:linear-gradient(180deg,rgba(227,195,140,.9),rgba(227,195,140,.25));-webkit-background-clip:text;background-clip:text}
+.tj-hanja{display:flex;flex-direction:column;align-items:center;font-family:var(--serif);font-weight:300;font-size:clamp(120px,17vw,250px);line-height:1.02;color:transparent;background:linear-gradient(180deg,rgba(227,195,140,.95),rgba(227,195,140,.28));-webkit-background-clip:text;background-clip:text}
 .tj-body h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,36px);letter-spacing:-.03em}
 .tj-body h2 strong{font-weight:600;color:var(--gold-l)}
 .tj-mean{font-family:var(--serif);font-size:clamp(26px,3.2vw,42px);line-height:1.45;font-weight:500;letter-spacing:-.04em;margin:28px 0 24px}
