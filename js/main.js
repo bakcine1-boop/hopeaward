@@ -55,7 +55,7 @@
   const ddEl = $('.js-dday');
   if (ddEl) {
     if (dd > 0) ddEl.textContent = 'D-' + dd;
-    else if (dd === 0) { ddEl.textContent = 'D-DAY'; ddEl.nextElementSibling.textContent = '오늘 오후 2시'; }
+    else if (dd === 0) { ddEl.textContent = 'D-DAY'; ddEl.nextElementSibling.textContent = '오늘 오전 11시'; }
     else { ddEl.parentElement.style.display = 'none'; }
   }
 
